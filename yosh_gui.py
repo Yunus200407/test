@@ -14,3 +14,4 @@ if yosh is not None:  # foydalanuvchi bekor qilmagan bo‘lsa
         messagebox.showinfo("Natija", "Balog‘at yoshida")
     else:
         messagebox.showinfo("Natija", "Balog‘at yoshida emas")
+else : messagebox.showinfo("Natija ", "Test")
